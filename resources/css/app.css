@@ -1,0 +1,68 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+@source '../**/*.vue';
+
+@theme {
+    --font-sans: 'Segoe UI', ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+    --surface: #fff9ef;
+    --surface-strong: #fff3da;
+    --ink: #1c1917;
+    --accent: #0f766e;
+    --accent-strong: #115e59;
+    --accent-soft: #ccfbf1;
+    --border: #e7d7bf;
+    --danger: #be123c;
+    --warning: #d97706;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top left, rgba(13, 148, 136, 0.14), transparent 28%),
+        radial-gradient(circle at bottom right, rgba(245, 158, 11, 0.18), transparent 22%),
+        linear-gradient(180deg, #fffaf2 0%, #fff4df 100%);
+    color: var(--ink);
+}
+
+.panel {
+    @apply rounded-3xl border border-stone-200/70 bg-white/85 shadow-sm backdrop-blur;
+}
+
+.btn-primary {
+    @apply inline-flex items-center justify-center rounded-2xl bg-teal-700 px-4 py-2.5 font-semibold text-white transition hover:bg-teal-800;
+}
+
+.btn-secondary {
+    @apply inline-flex items-center justify-center rounded-2xl border border-stone-300 bg-white px-4 py-2.5 font-semibold text-stone-700 transition hover:border-stone-400 hover:bg-stone-50;
+}
+
+.btn-danger {
+    @apply inline-flex items-center justify-center rounded-2xl bg-rose-700 px-4 py-2.5 font-semibold text-white transition hover:bg-rose-800;
+}
+
+.input {
+    @apply w-full rounded-2xl border border-stone-300 bg-white px-4 py-3 text-stone-900 outline-none transition focus:border-teal-600 focus:ring-4 focus:ring-teal-100;
+}
+
+.label {
+    @apply mb-2 block text-sm font-semibold text-stone-700;
+}
+
+.helper {
+    @apply mt-1 text-sm text-stone-500;
+}
+
+.error {
+    @apply mt-1 text-sm text-rose-700;
+}
